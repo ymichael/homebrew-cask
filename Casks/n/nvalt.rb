@@ -1,6 +1,6 @@
 cask "nvalt" do
-  version "3.0.55,184"
-  sha256 "abead6f0457522bad08a775ee80af5349f3312126146eb3406bae2aacd66a958"
+  version "3.0.56,185"
+  sha256 "119a128e76beb6f586b5fae3fbbfc09ae1a6b94c9dfed7db7ad544f94160d5db"
 
   url "https://updates.designheresy.com/nvalt/nvALT#{version.csv.first}#{version.csv.second}.zip"
   name "nvALT"
