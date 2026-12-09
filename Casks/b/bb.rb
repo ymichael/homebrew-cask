@@ -36,4 +36,6 @@ cask "bb" do
     url :url
     regex(/^desktop[._-]v?(\d+(?:\.\d+)+)$/i)
   end
+
+  auto_updates true
 end
